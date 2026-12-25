@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "React Hooks Study Jam",
+    "date": "2027-01-18",
+    "location": "ASTU Lab B2",
+    "description": "Hands-on walkthrough of useEffect cleanup, AbortController, and custom hooks."
+  },
+  {
+    "id": "2",
+    "name": "Frontend Demo Night",
+    "date": "2027-02-04",
+    "location": "Campus Auditorium",
+    "description": "Students present multi-page React apps and share deployment tips."
+  },
+  {
+    "id": "3",
+    "name": "Accessible Forms Workshop",
+    "date": "2027-02-20",
+    "location": "Adama Tech Hub",
+    "description": "Practical session on labels, per-field validation, and keyboard navigation."
+  }
+]
